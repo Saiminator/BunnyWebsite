@@ -22,14 +22,14 @@ body {
 
 main,
 .disclosure {
-  width: min(72rem, calc(100% - 3rem));
+  width: min(72rem, calc(100% - clamp(2rem, 5vw, 3rem)));
   margin-inline: auto;
 }
 
 main {
   display: grid;
-  gap: 2rem;
-  padding-block: clamp(2.5rem, 6vw, 5rem);
+  gap: 1.1rem;
+  padding-block: clamp(1.25rem, 3vw, 2.25rem);
 }
 
 h1,
@@ -42,7 +42,8 @@ dl {
 
 h1 {
   font-family: "Arial Black", system-ui, sans-serif;
-  font-size: clamp(2.55rem, 6vw, 5.25rem);
+  font-size: clamp(1.85rem, 7.2vw, 3.8rem);
+  white-space: nowrap;
   font-weight: 950;
   letter-spacing: -.075em;
   line-height: .94;
@@ -54,8 +55,8 @@ h1 span {
 }
 
 .intro {
-  margin-top: 1.4rem;
-  max-width: 39ch;
+  margin-top: .85rem;
+  max-width: 55ch;
   font-size: clamp(1rem, 2vw, 1.2rem);
 }
 
@@ -71,13 +72,13 @@ h2 {
 
 dt {
   border-top: 1px solid var(--rule);
-  padding-top: .75rem;
+  padding-top: .5rem;
   color: var(--red);
   font-weight: 750;
 }
 
 dd {
-  margin: .2rem 0 .85rem;
+  margin: .1rem 0 .55rem;
 }
 
 dd:last-child {
@@ -86,7 +87,7 @@ dd:last-child {
 
 .requirements {
   border-left: .25rem solid var(--red);
-  padding: .85rem 1rem;
+  padding: .65rem .85rem;
   background: #efe3db;
 }
 
@@ -124,6 +125,8 @@ dd:last-child {
 
 .comic {
   align-self: start;
+  justify-self: center;
+  width: min(100%, 24rem, 40svh);
   padding: clamp(.35rem, 1vw, .65rem);
   border: 1px solid var(--ink);
   background: white;
@@ -138,7 +141,7 @@ dd:last-child {
 
 .disclosure {
   border-top: 1px solid var(--rule);
-  padding-block: 1.5rem 2.5rem;
+  padding-block: .85rem 1.25rem;
   color: var(--muted);
   font-size: .9rem;
 }
@@ -149,9 +152,13 @@ dd:last-child {
 
 @media (min-width: 52rem) {
   main {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
     grid-template-rows: repeat(3, auto) 1fr;
     column-gap: clamp(2.5rem, 5vw, 5rem);
+  }
+
+  h1 {
+    font-size: clamp(2.4rem, 5vw, 4.25rem);
   }
 
   main > :not(.comic) {
@@ -161,5 +168,6 @@ dd:last-child {
 
   .comic {
     grid-area: 1 / 2 / span 4;
+    width: min(100%, 27rem, 46svh);
   }
 }
