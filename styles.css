@@ -171,3 +171,30 @@ dd:last-child {
     width: min(100%, 27rem, 46svh);
   }
 }
+
+@media (min-width: 52rem) and (min-height: 68rem) {
+  main {
+    row-gap: 1.7rem;
+    padding-block: 3.25rem 2.75rem;
+  }
+
+  .intro {
+    margin-top: 1.15rem;
+  }
+
+  dt {
+    padding-top: .7rem;
+  }
+
+  dd {
+    margin-bottom: .75rem;
+  }
+
+  .requirements {
+    padding-block: .85rem;
+  }
+
+  .disclosure {
+    padding-top: 1.2rem;
+  }
+}
