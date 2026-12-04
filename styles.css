@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #292330;
+  background: #fbf8fc;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 42rem;
+  margin-inline: auto;
+  padding: 3rem 1.25rem;
+}
+
+h1,
+h2 {
+  line-height: 1.15;
+  margin: 0 0 .75rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.4rem);
+}
+
+h2 {
+  font-size: 1.3rem;
+}
+
+p {
+  margin: 0;
+}
+
+.intro {
+  font-size: 1.15rem;
+}
+
+section,
+figure {
+  margin: 2rem 0 0;
+}
+
+dl {
+  margin: 0;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 .75rem;
+}
+
+.download {
+  display: inline-block;
+  padding: .65rem 1rem;
+  background: #573676;
+  color: white;
+  border-radius: .4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.download:hover {
+  background: #402655;
+}
+
+.download:focus-visible {
+  outline: 2px solid #573676;
+  outline-offset: 4px;
+}
+
+.download-note {
+  margin-top: .5rem;
+  color: #5f5365;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
