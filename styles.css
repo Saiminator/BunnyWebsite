@@ -8,6 +8,7 @@
 
 body {
   margin: 0;
+  background: linear-gradient(180deg, #f1e0fa, #fbf8fc 36rem);
 }
 
 main {
@@ -83,4 +84,38 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+header {
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 1rem;
+  background: #38214e;
+  color: #fff5ff;
+}
+
+h1 {
+  color: #ffd1f2;
+}
+
+dt {
+  color: #573676;
+}
+
+dd {
+  margin-bottom: 1rem;
+  padding-left: .8rem;
+  border-left: 3px solid #d9b2eb;
+}
+
+figure img {
+  border-radius: .75rem;
+}
+
+.disclosure {
+  padding-top: 1.5rem;
+  border-top: 1px solid #d9b2eb;
+}
+
+.disclosure p + p {
+  margin-top: .75rem;
 }
