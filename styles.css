@@ -136,19 +136,28 @@ dd:last-child {
   outline-offset: 4px;
 }
 
+.downloads,
+.comic-column {
+  --note-margin: .45rem;
+  --note-line-height: 1.4rem;
+}
+
 .download-note {
-  margin-top: .45rem;
+  margin-top: var(--note-margin);
+  line-height: var(--note-line-height);
   color: var(--muted);
   font-size: .9rem;
 }
 
 .comic {
+  --frame-padding: var(--frame-padding);
+  --frame-shadow: .45rem;
   width: min(100%, 24rem, 40svh);
   margin-inline: auto;
-  padding: clamp(.35rem, 1vw, .65rem);
+  padding: var(--frame-padding);
   border: 1px solid var(--ink);
   background: white;
-  box-shadow: .45rem .45rem 0 var(--red);
+  box-shadow: var(--frame-shadow) var(--frame-shadow) 0 var(--red);
 }
 
 .comic img {
@@ -191,8 +200,10 @@ dd:last-child {
 
   .comic {
     width: min(100%, 30rem, 49svh);
-    /* Reserve room for the download note and frame below the image. */
-    width: min(100%, 30rem, 49svh, calc((100cqh - 1.75rem) * .625));
+    /* Fit the original comic proportions above the download note. */
+    --frame-inset: calc(2 * var(--frame-padding) + 2px);
+    --image-height: calc(100cqh - var(--note-margin) - var(--note-line-height) - var(--frame-inset) - var(--frame-shadow));
+    width: min(calc(100% - var(--frame-shadow)), calc(var(--image-height) * 4118 / 6580 + var(--frame-inset)));
   }
 }
 
