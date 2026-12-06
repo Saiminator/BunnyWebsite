@@ -104,7 +104,7 @@ dd:last-child {
 }
 
 .download,
-.discord {
+.secondary-action {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -120,18 +120,18 @@ dd:last-child {
   background: #792129;
 }
 
-.discord {
+.secondary-action {
   border: 1px solid var(--red);
   background: transparent;
   color: var(--red);
 }
 
-.discord:hover {
+.secondary-action:hover {
   background: #efe3db;
 }
 
 .download:focus-visible,
-.discord:focus-visible {
+.secondary-action:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 4px;
 }
